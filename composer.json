@@ -13,7 +13,7 @@
         "ext-kinetis_eventloop": "*"
     },
     "require-dev": {
-        "kinetis/framework": "dev-main",
+        "kinetis/framework": "^1.45.1",
         "phpstan/phpstan": "^2.4.1",
         "phpstan/phpstan-strict-rules": "^2.1.3",
         "phpunit/phpunit": "^13.5.6",
@@ -35,12 +35,6 @@
             "Kinetis\\EventLoopRevoltBridge\\Tests\\": "tests/"
         }
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../framework"
-        }
-    ],
     "config": {
         "sort-packages": true
     },
